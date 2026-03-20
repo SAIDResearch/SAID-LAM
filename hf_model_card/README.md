@@ -198,13 +198,24 @@ model-index:
             name: main_score
             value: 0.5603
 ---
+<p align="center"><code>SAIDResearch</code></p>
 
-# SAID-LAM-v1
+<h1 align="center">LAM</h1>
 
-**LAM (Linear Attention Models) — a new family beyond semantic transformers. SAID‑LAM‑v1 is Linear Attention Memory.**
+<p align="center"><code>SAID‑LAM‑v1</code></p>
 
-*"The answer IS X. Because I Said so." — At ANY scale.*
+<p align="center"><img src="https://img.shields.io/badge/O(n)-Linear_Complexity-0f0f0f?style=flat-square" /></p>
 
+<p align="center">
+LAM (Linear Attention Models) — a new family beyond semantic transformers.<br>
+SAID‑LAM‑v1 is <strong>Linear Attention Memory</strong>.
+</p>
+
+<p align="center"><em>PHILOSOPHY: DETERMINISM OVER PROBABILITY</em></p>
+
+<p align="center"><em>"The answer IS X. Because I Said so." — At ANY scale</em></p>
+
+---
 SAID-LAM-v1 is a 23.85M parameter embedding model with O(n) linear complexity. Where standard transformers rely on O(n²) attention that slows and runs out of memory as context grows, LAM models replace this entirely with a recurrent state update that runs in strict O(n) time and constant memory, defining a new direction separate from transformer-based semantic models.
 
 Distilled from [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), while extending context from 512 tokens to **32K+ tokens** — and demonstrating 100% recall on LongEmbed Needle-in-a-Haystack benchmarks across evaluated scales.
